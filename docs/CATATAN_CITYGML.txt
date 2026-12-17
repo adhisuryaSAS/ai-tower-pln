@@ -1,0 +1,10 @@
+HASIL CITYGML 2.0
+
+kabel_tower.gml       212 kabel dan 29 tower (rangka, isolator, jumper) sebagai GenericCityObject dengan atribut dan warna.
+                      LoD1 kabel = garis sumbu, LoD2 = bentuk 3D.
+permukaan_tanah.gml   tanah tanpa bangunan dan pohon (TINRelief, grid 5 m) dengan foto udara. Folder tekstur harus tetap di sebelahnya.
+
+Koordinat EPSG:23834 (TM-3 zona 48.2). Z = tinggi elipsoid WGS84, sama dengan point cloud.
+Kabel dan batang tower digambar lebih tebal dari aslinya. Kawat tanah, ukuran badan tower, dan tegangan masih perkiraan.
+T20-T21, T25-T26, T02-TC01 terukur lemah. T03-T04 belum dimodelkan.
+Buat ulang kabel dan tower: python buat_citygml.py

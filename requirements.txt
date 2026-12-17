@@ -1,0 +1,12 @@
+# Python 3.11. Install:  python -m pip install -r requirements.txt
+laspy>=2.5        # baca/tulis LAS
+lazrs>=0.6        # dukungan LAZ (opsional)
+numpy>=1.26
+scipy>=1.11       # filter morfologi (DTM), KD-tree, convex hull
+pandas>=2.0
+pyproj>=3.6       # konversi TM-3 <-> WGS84
+matplotlib>=3.8   # mosaik, kartu tower, peta, profil
+pillow>=10
+
+# Di luar pip:
+# QGIS 3.34 (OSGeo4W) -> GDAL dengan driver ECW (gdal_translate, ogr2ogr, osgeo.gdal)

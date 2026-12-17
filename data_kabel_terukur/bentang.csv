@@ -1,0 +1,28 @@
+jalur,dari,ke,a,skor_cocok,mutu
+C,T01,T02,1916,0.34,terukur sedang
+C,T02,TC01,1826,0.29,terukur lemah - cek lapangan
+C2,T04,T05,1858,0.67,terukur baik
+A,T13,T14,1863,0.67,terukur baik
+A,T14,TB01,1845,0.87,terukur baik
+A,T15,T16,1915,0.75,terukur baik
+A,T16,TB03,1971,0.57,terukur baik
+D,T17,TB06,1799,0.76,terukur baik
+A,T18,T20,1924,0.69,terukur baik
+A,T20,T21,1908,0.26,terukur lemah - cek lapangan
+A,T21,TB04,1904,0.69,terukur baik
+A,T22,T23,1856,0.72,terukur baik
+A,T23,TB05,1387,0.63,terukur baik
+B,T25,T26,1822,0.13,terukur lemah - cek lapangan
+A,TB01,TB02,1939,0.81,terukur baik
+A,TB02,T15,1923,0.59,terukur baik
+A,TB03,T18,1962,0.48,terukur sedang
+A,TB04,T22,1869,0.89,terukur baik
+A,TB05,TB09,1662,0.58,terukur baik
+B,TB05e,T25,1706,0.71,terukur baik
+B,TB05l,TB09l,1643,0.50,terukur sedang
+D,TB06,TB07,1702,0.72,terukur baik
+D,TB07,TB08,1852,0.51,terukur sedang
+D,TB08,T19,1800,0.51,terukur sedang
+A,TB09,T24,1823,0.43,terukur sedang
+B,TB09l,T24l,1784,0.57,terukur baik
+C,TC01,T03,1890,0.41,terukur sedang

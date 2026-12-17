@@ -1,0 +1,6 @@
+nama,jalur,urutan,judul
+A,A,T13 T14 TB01 TB02 T15 T16 TB03 T18 T20 T21 TB04 T22 T23 TB05 TB09 T24,Profil jalur A (sirkit atas di TB05 - T24)
+B,B,T26 T25 TB05 TB09 T24,Profil jalur B (sirkit bawah di TB05 - T24)
+C,C,T01 T02 TC01 T03,Profil jalur C
+C2,C2,T04 T05,Profil jalur C2
+D,D,T17 TB06 TB07 TB08 T19,Profil jalur D

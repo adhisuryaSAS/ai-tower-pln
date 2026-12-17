@@ -1,0 +1,27 @@
+id,blok,x_tm3,y_tm3,lon,lat,z_tanah,z_puncak,tinggi_m,bentuk,lebar_kaki_perkiraan_m,orientasi_deg,kelas_tinggi,n_titik,catatan
+T01,Blok_C_D,212311.55,812236.41,106.6112582,-6.2202895,38.61,61.0,22.4,lattice baja 4 kaki (persegi),13.0,0.8,puncak tidak lengkap di point cloud / SUTT rendah,8339,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T02,Blok_C_D,212597.76,812242.75,106.6138446,-6.2202316,38.79,61.65,22.9,lattice baja 4 kaki (persegi),11.2,4.9,puncak tidak lengkap di point cloud / SUTT rendah,6675,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T03,Blok_C_D,213415.81,812257.59,106.6212372,-6.2200957,35.95,55.21,19.3,lattice baja 4 kaki (persegi),13.3,88.9,puncak tidak lengkap di point cloud / SUTT rendah,8475,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T04,Blok_C_D,214598.3,812377.58,106.6319229,-6.2190081,35.94,58.48,22.5,lattice baja 4 kaki (persegi),9.3,20.7,puncak tidak lengkap di point cloud / SUTT rendah,11095,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T05,Blok_C_D,214802.76,812464.01,106.6337705,-6.218226,40.15,66.13,26.0,lattice baja 4 kaki (persegi),10.1,24.3,puncak tidak lengkap di point cloud / SUTT rendah,11859,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T06,Blok_C_D,215763.05,813658.31,106.6424456,-6.207423,36.24,57.46,21.2,lattice baja 4 kaki (persegi),10.3,83.0,puncak tidak lengkap di point cloud / SUTT rendah,7814,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T07,Blok_C_D,215899.16,813173.23,106.6436767,-6.2118095,38.06,58.66,20.6,lattice baja 4 kaki (persegi),9.9,77.5,puncak tidak lengkap di point cloud / SUTT rendah,9095,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T08,Blok_C_D,216984.8,811765.81,106.653491,-6.2245348,39.21,74.44,35.2,lattice baja 4 kaki (persegi),6.6,44.6,tinggi (kemungkinan SUTT 150 kV),8134,
+T09,Blok_C_D,217113.04,814043.8,106.6546439,-6.2039335,33.8,59.93,26.1,lattice baja 4 kaki (persegi),11.3,63.8,puncak tidak lengkap di point cloud / SUTT rendah,9894,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T10,Blok_C_D,219946.65,812448.72,106.6802549,-6.2183505,31.56,52.34,20.8,lattice baja 4 kaki (persegi),13.4,66.3,puncak tidak lengkap di point cloud / SUTT rendah,10736,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T11,Blok_A_B,221008.38,811884.25,106.6898514,-6.2234519,38.23,73.23,35.0,lattice baja 4 kaki (persegi),13.9,23.0,tinggi (kemungkinan SUTT 150 kV),10989,
+T12,Blok_A_B,221428.49,813451.25,106.6936428,-6.2092793,27.69,89.07,61.4,lattice baja 4 kaki (persegi),11.0,29.4,sangat tinggi (kemungkinan SUTET 500 kV),10524,
+T13,Blok_A_B,221829.18,811800.99,106.6972692,-6.2242021,31.25,54.41,23.2,lattice baja 4 kaki (persegi),14.2,89.8,puncak tidak lengkap di point cloud / SUTT rendah,8774,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T14,Blok_A_B,221941.97,812010.25,106.6982877,-6.2223093,33.65,61.83,28.2,lattice baja 4 kaki (persegi),14.7,69.7,puncak tidak lengkap di point cloud / SUTT rendah,10925,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T15,Blok_A_B,222516.76,813057.82,106.7034784,-6.2128336,29.26,59.68,30.4,lattice baja 4 kaki (persegi),13.1,62.7,tinggi (kemungkinan SUTT 150 kV),12937,
+T16,Blok_A_B,222649.38,813291.44,106.7046761,-6.2107204,30.25,51.24,21.0,lattice baja 4 kaki (persegi),13.3,5.1,puncak tidak lengkap di point cloud / SUTT rendah,8074,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T17,Blok_A_B,222748.29,809311.44,106.7055839,-6.2467131,32.56,52.16,19.6,lattice baja 4 kaki (persegi),9.4,19.7,puncak tidak lengkap di point cloud / SUTT rendah,6241,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T18,Blok_A_B,223004.27,813952.73,106.7078807,-6.2047389,28.57,50.73,22.2,lattice baja 4 kaki (persegi),7.9,29.8,puncak tidak lengkap di point cloud / SUTT rendah,5948,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T19,Blok_A_B,223106.73,807795.46,106.7088286,-6.2604216,41.47,72.67,31.2,lattice baja 4 kaki (persegi),9.8,9.4,tinggi (kemungkinan SUTT 150 kV),7098,
+T20,Blok_A_B,223192.24,814286.95,106.7095782,-6.2017157,26.78,55.4,28.6,lattice baja 4 kaki (persegi),14.4,50.1,puncak tidak lengkap di point cloud / SUTT rendah,14149,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T21,Blok_A_B,223493.12,814547.49,106.7122961,-6.1993584,26.76,62.69,35.9,lattice baja 4 kaki (persegi),15.2,43.0,tinggi (kemungkinan SUTT 150 kV),17813,
+T22,Blok_A_B,223991.42,814982.36,106.7167974,-6.1954238,25.08,53.31,28.2,lattice baja 4 kaki (persegi),14.2,48.9,puncak tidak lengkap di point cloud / SUTT rendah,13737,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T23,Blok_A_B,224241.41,815204.54,106.7190556,-6.1934136,26.86,65.01,38.1,lattice baja 4 kaki (persegi),7.2,37.6,tinggi (kemungkinan SUTT 150 kV),7538,
+T24,Blok_A_B,224335.55,815700.94,106.7199045,-6.1889241,24.78,47.51,22.7,lattice baja 4 kaki (persegi),8.1,41.8,puncak tidak lengkap di point cloud / SUTT rendah,7074,tinggi kemungkinan kurang (puncak lattice tidak terekam penuh)
+T25,Blok_A_B,224419.84,815443.07,106.7206671,-6.1912558,26.14,88.39,62.2,lattice baja 4 kaki (persegi),6.2,58.7,sangat tinggi (kemungkinan SUTET 500 kV),8369,
+T26,Blok_A_B,224677.37,815517.96,106.7229939,-6.1905775,27.6,92.5,64.9,lattice baja 4 kaki (persegi),9.2,69.6,sangat tinggi (kemungkinan SUTET 500 kV),10042,

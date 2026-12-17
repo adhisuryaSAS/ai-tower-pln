@@ -1,0 +1,50 @@
+# Data mentah dan hasil olahan besar (tidak masuk repo)
+*.las
+*.laz
+*.ecw
+*.tif
+*.tiff
+*.b3dm
+*.glb
+*.gml
+*.dxf
+*.kml
+*.kmz
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.zip
+*.mp4
+*.pptx
+hasil_olah_data/
+hasil_kabel/
+HASIL_*/
+KADASTER_*/
+adm_kota-tangerang/
+data_kabel_terukur/peta_dasar/*.png
+*.log
+*.err
+hasil_citygml/
+tekstur/
+data_mentah/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Rahasia dan pengaturan lokal
+.env
+*.key
+credentials*.json
+.vscode/
+.idea/
+
+# Sistem
+Thumbs.db
+Desktop.ini
+.DS_Store

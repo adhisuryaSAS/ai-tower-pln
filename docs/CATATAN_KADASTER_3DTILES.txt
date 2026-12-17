@@ -1,0 +1,10 @@
+KADASTER 3D PER KELURAHAN (3D Tiles, untuk portal 3D Cadastre Bhumi)
+
+Tiap folder kelurahan berisi satu zip. Unggah zip itu apa adanya, jangan diekstrak dan jangan di-zip ulang, karena portal mencari tileset.json di dalam zip.
+Isi zip: tower dan kabel rinci (kabel_tower.b3dm) + persil ruang tembus pandang (RB = ruang bebas, TP = tapak tower).
+
+Posisi tower dan jalur kabel dari model terukur. Penguat kecil, pondasi, piringan isolator, dan jumlah kabel per fasa (4 untuk 500 kV, 2 untuk 150 kV) = perkiraan bentuk umum.
+Kabel digambar lebih tebal dari aslinya supaya terlihat. Kabel dipotong di batas kelurahan, sambungannya ada di zip kelurahan sebelah.
+Versi CityGML ada di folder per_kelurahan. Di_luar_Kota_Tangerang = bagian jalur di luar data batas Kota Tangerang.
+ID persil sementara (bukan NIB), status hak kosong, tegangan dan ukuran tapak tower perkiraan.
+Buat ulang: python kadaster_per_kelurahan.py

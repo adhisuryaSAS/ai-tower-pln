@@ -1,0 +1,5 @@
+nama,judul,x,y,z,azimut,elevasi,jarak,fokus,radius
+utara,Tower sudut utara: TB05 dan TB09 (4 sirkit) serta T23 - T26,224330,815540,62,158,20,400,1.15,330
+jalur_A,Jalur A: T15 - T18,222640,813270,52,235,17,330,1.0,420
+jalur_C,Jalur C: T01 - TC01,212640,812240,55,118,18,300,1.0,420
+jalur_D,Jalur D: T17 - TB08,222915,808640,68,205,17,330,1.0,460

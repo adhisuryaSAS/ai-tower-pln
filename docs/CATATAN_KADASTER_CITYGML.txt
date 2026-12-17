@@ -1,0 +1,12 @@
+KADASTER 3D PER KELURAHAN (CityGML 2.0, EPSG:23834, Z elipsoid)
+
+Tiap folder = Kecamatan_Kelurahan, berisi:
+persil_ruang_3d_....gml   ruang bebas dan tapak tower, tiap persil berupa Solid tertutup
+kabel_tower_....gml       kabel, tower, isolator
+
+Persil dan kabel dipotong tepat di garis batas adm_kota-tangerang. Rangka tower tidak dipotong, ikut kelurahan tempat titik tengahnya.
+Batas itu berasal dari data 1:50.000 tahun 2016, jadi bisa bergeser beberapa meter dari batas resmi terbaru.
+Di_luar_Kota_Tangerang = bagian jalur yang tidak masuk poligon kelurahan mana pun di data batas.
+ID persil sementara (bukan NIB), status hak kosong, tegangan dan ukuran tapak tower perkiraan.
+ringkasan.csv = jumlah persil, luas, volume, dan daftar tower tiap kelurahan.
+Buat ulang: python kadaster_per_kelurahan.py

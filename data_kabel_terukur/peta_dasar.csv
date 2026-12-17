@@ -1,0 +1,10 @@
+lembar,x0,y0,x1,y1,judul,legenda
+A1,221700,811650,222450,812800,Jalur A bagian 1: T13 - TB02,upper left
+A2,222150,812500,223150,814100,Jalur A bagian 2: TB02 - T18,upper left
+A3,222850,813800,223900,815000,Jalur A bagian 3: T18 - T21,upper left
+A4,223600,814650,224450,815550,Jalur A bagian 4: T21 - T23,upper left
+A5,223950,815100,224850,815850,Jalur A dan B utara: T23 - T24 dan T25 - T26,lower left
+C,212150,811950,213600,812550,Jalur C: T01 - T03,upper right
+C2,214400,812150,215000,812700,Jalur C2: T04 - T05,upper right
+D,222600,807650,223350,809500,Jalur D: T17 - T19,lower left
+SEMUA,211800,807400,225300,816200,Kabel transmisi terukur,lower left

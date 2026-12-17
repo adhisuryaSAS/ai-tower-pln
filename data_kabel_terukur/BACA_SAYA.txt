@@ -1,0 +1,9 @@
+DATA KABEL TERUKUR (masukan kabel_terukur.py / tahap 9)
+tower.csv   : pusat tower (dari kaki di ortho), tanah DTM, puncak, jenis (tarik/gantung), arah jalur.
+              Ukuran badan (kaki, pinggang) dan tegangan adalah perkiraan.
+simpul.csv  : titik kabel di tiap tower (x, y, z), diukur dari foto drone mentah. GSW (kawat tanah) perkiraan dari lengan puncak.
+              TB05e/TB05l, TB09l, T24l = sirkit bawah di tower 4 sirkit.
+bentang.csv : parameter catenary a (m) tiap bentang, tingkat kecocokan dengan foto (0-1), dan mutu.
+Z = tinggi elipsoid, sama dengan point cloud. KML dikurangi 17.94 m (geoid EGM96) supaya pas di Google Earth.
+Belum dimodelkan: T03-T04 (1.189 m), tower di antaranya belum ditemukan.
+Ubah angka di CSV lalu jalankan: python kabel_terukur.py
